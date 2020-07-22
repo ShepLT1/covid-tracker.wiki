@@ -49,3 +49,6 @@ Each person has to do this. & Accept changes made by others. If changes from mas
 Look at files changed.
 
 **Get the git history extension.**
+
+
+Don't forget to periodically declutter the repo by deleting old & no-longer-necessary (already-merged-with-master) branches. [See detailed instructions here.](https://devconnected.com/how-to-clean-up-git-branches/#Clean_Up_Remote_Branches)
