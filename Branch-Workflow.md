@@ -2,10 +2,20 @@
 
 ### Creating a new branch:
 * In the terminal, enter `git checkout -b your-branch-name`. This will create a new branch called `your-branch-name`. You can verify this by running `git branch`.
-* Add & commit your changes as normal.
-* To push your branch to github, use the command `git push origin your-branch-name`.
+* Add & commit your changes as normal inside of your branch.
+* Whenever anyone merges changes with origin master, your branch will now be behind master! You will need to go through the following sequence locally before creating your pull request on GitHub:
+`git checkout master`
+
+`git pull`
+
+`git checkout your-branch-name`
+
+`git merge master`
+
+*(Another option is to use the console command `git pull origin master` from within `your-branch-name`. This pulls from master and attempts to merge directly on your branch.)*
 
 ### Creating a Pull Request:
+* To push your branch to github, use the console command `git push origin your-branch-name`.
 * On the main repo page on GitHub, click "Compare & Pull Request".
 * On the next page, add a description of the work that was done and click the "Pull Request" button.
 * This should create a pull request for your branch, viewable under the Pull Requests tab on the repo.
@@ -28,14 +38,13 @@
 
 ### Notes on Pull Requests:
 
-Have 2 reviewers for each PR pull request
-Watch out for multiple people working on the same files. So make different script files. Ideally, each person working on their own file. Set a PR process. Pull from master, switch back to the branch, fix merge issues on branch.
-Assuming they are on their own branch, my-branch
-`git checkout master`
-`git pull`
-`git checkout my-branch`
-`git merge master`
-^This is to update your branch with master after a PR is merged.
+Have 2 reviewers for each PR pull request.
+
+Watch out for multiple people working on the same files. So make different script files. Ideally, each person working on their own file. 
+Always update your branch with master after a PR is merged.
+
 Each person has to do this. & Accept changes made by others. If changes from master are not accepted, and later that person does a PR with my-branch, then it can break master.
+
 Look at files changed.
+
 **Get the git history extension.**
