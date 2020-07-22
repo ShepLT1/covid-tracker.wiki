@@ -4,6 +4,7 @@
 * In the terminal, enter `git checkout -b your-branch-name`. This will create a new branch called `your-branch-name`. You can verify this by running `git branch`.
 * Add & commit your changes as normal inside of your branch.
 * Whenever anyone merges changes with origin master, your branch will now be behind master! You will need to go through the following sequence locally before creating your pull request on GitHub:
+
 `git checkout master`
 
 `git pull`
